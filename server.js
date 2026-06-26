@@ -11,7 +11,7 @@ const SVRS_URL =
 const SOAP_NS = "http://www.portalfiscal.inf.br/nfe/wsdl/ccgConsGTIN";
 
 // Middleware de autenticação básica para proteger o proxy
-const AUTH_TOKEN = process.env.PROXY_SECRET || "troque-esse-token";
+const AUTH_TOKEN = process.env.PROXY_SECRET || "Dominiofarma@123";
 
 app.use((req, res, next) => {
   const token = req.headers["x-proxy-secret"];
